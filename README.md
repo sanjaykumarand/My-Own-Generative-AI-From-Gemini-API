@@ -1,1 +1,1 @@
-https://sanjaykumaran.neocities.org/skai
+https://sanjaykumaran.vercel.app/skai
